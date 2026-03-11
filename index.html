@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Patient Dashboard</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h2>Patients</h2>
+        <ul id="patientList"></ul>
+    </aside>
+
+    <main class="main">
+
+        <section class="chart-section">
+            <h2>Diagnosis History</h2>
+            <canvas id="bpChart"></canvas>
+        </section>
+
+        <section class="cards">
+            <div class="card">
+                <h3>Respiratory Rate</h3>
+                <p id="respRate"></p>
+            </div>
+
+            <div class="card">
+                <h3>Temperature</h3>
+                <p id="temperature"></p>
+            </div>
+
+            <div class="card">
+                <h3>Heart Rate</h3>
+                <p id="heartRate"></p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Diagnostic List</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Problem</th>
+                        <th>Description</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="diagnosticTable"></tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Lab Results</h2>
+            <ul id="labResults"></ul>
+        </section>
+
+    </main>
+
+    <aside class="profile">
+        <img id="profilePic"/>
+        <h2 id="name"></h2>
+        <p id="dob"></p>
+        <p id="gender"></p>
+        <p id="phone"></p>
+        <p id="insurance"></p>
+    </aside>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
